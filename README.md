@@ -1,0 +1,104 @@
+# Apitory Agent Skills — Connected
+
+Small parts that make your AI a little smarter at one job.
+These ones connect to an official API with your own key,
+so read this first. The key is yours, the billing account
+is yours, and nothing here stores your key or your data.
+If you're unsure, ask your AI to read one before
+installing and check that it's safe. Enjoy your AI life!
+
+This is the connected line. For skills that connect to
+nothing and need no key, see the clean line:
+[Apitory/agent-skills](https://github.com/Apitory/agent-skills)
+
+## Promises (connected line)
+
+- Official APIs only. No scraping, no unofficial routes.
+- Your key stays yours. It lives in your environment
+  variable or MCP client settings, never in these files,
+  never in a ledger, never in chat.
+- The ledger follows the provider's terms. For Google
+  Maps that means Place ID, your note, and the check
+  date only. Place details are fetched fresh each time,
+  with Google Maps source links shown.
+- Billing is honest and yours. Free ranges, prices, and
+  the options that bill at a higher rate are written
+  down before you run anything, with a budget alert as
+  part of setup.
+
+## Skills
+
+| Skill | Use when | Input | Output | Cannot |
+|---|---|---|---|---|
+| [maps-place-ledger](skills/maps-place-ledger/SKILL.md) | Building a list of places to visit or contact, or checking whether saved places changed | A search request and your own Google Maps API key | A ledger of Place ID, your note, priority, and last checked date | Work without your key; store or redistribute Google Maps content |
+
+## Install
+
+With the skills CLI:
+
+```bash
+npx skills add Apitory/agent-skills-connected
+```
+
+Or copy the skill folder into your agent's skills
+directory (for example `~/.claude/skills/` or
+`~/.codex/skills/`).
+
+## Setup: maps-place-ledger
+
+This skill talks to the official Maps Experience agent
+tools MCP server at `https://mapstools.googleapis.com/mcp`.
+You need your own Google Maps Platform API key.
+
+1. In Google Cloud Console, enable the Maps Experience
+   agent tools service (`mapstools.googleapis.com`) and
+   create an API key. Google also offers a no-cost Maps
+   Demo Key for prototyping, with daily quota limits.
+2. Restrict the key to this API only.
+3. Set a billing budget alert on your Google Cloud
+   account before the first search.
+4. Put the key in the `GOOGLE_MAPS_API_KEY` environment
+   variable, or in your MCP client's settings as the
+   `X-Goog-Api-Key` header for
+   `https://mapstools.googleapis.com/mcp`. Never paste
+   the key into a chat with your AI.
+
+### What it costs
+
+Prices as of 2026-12-18, from Google's official docs.
+Check the current prices before relying on them:
+https://developers.google.com/maps/ai/maps-experience-agent-tools
+
+- Essentials: 10,000 requests a month at no charge,
+  then $7 per 1,000 requests.
+- Pro: 5,000 requests a month at no charge, then $14
+  per 1,000 requests. A request bills as Pro when it
+  uses a Pro option, and an AI can set those options
+  on its own. Pro options include `search_along_route`
+  (every request), `page_size` above 5,
+  `include_extended_details`, traffic-aware routing,
+  more than 10 intermediate waypoints, pollen, and
+  historical air quality.
+- The skill stays on Essentials by default and tells
+  the model not to use Pro options unless you ask.
+- Resolving place names or Maps URLs to Place IDs is
+  billed at no charge.
+
+### What the ledger may keep
+
+Google's terms allow keeping Place IDs without a time
+limit. Coordinates may be kept at most 30 days. Place
+names, addresses, phone numbers, ratings, and reviews
+must not be stored or redistributed, so the ledger
+never writes them down. Details are fetched fresh when
+you review the ledger, and Google Maps source links are
+shown right after the results. Do not use this with a
+model that caches, stores, or trains on inputs.
+
+Not yet verified with a real key. The procedure follows
+Google's official documentation as of 2026-12-18, but
+no live run has been made from this repo yet.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

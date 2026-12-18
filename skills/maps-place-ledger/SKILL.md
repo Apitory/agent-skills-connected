@@ -1,0 +1,71 @@
+---
+name: maps-place-ledger
+description: Search Google Maps through the official Maps Experience agent tools with the user's own API key and keep a ledger of Place IDs, notes, and check dates. Use when building a list of places to visit or contact, or checking whether saved places changed. Can search and deduplicate by Place ID; cannot work without the user's key, and never stores or redistributes Google Maps content.
+---
+
+# Maps Place Ledger
+
+Connects to Google Maps through the official Maps
+Experience agent tools, with the user's own key. The
+ledger keeps only what Google's terms allow.
+
+## Before the first search
+
+1. The user creates their own Google Maps Platform API
+   key and enables `mapstools.googleapis.com`. Setup
+   details are in this repo's README.
+2. The key lives in the user's environment variable
+   `GOOGLE_MAPS_API_KEY` or their MCP client settings.
+   Never ask the user to paste the key in chat. Never
+   write it into the ledger, logs, or any file here.
+3. The user restricts the key to this API only and
+   sets a billing budget alert before searching.
+   Billing goes to the user's own Google account.
+4. Stay on the Essentials range by default. Never call
+   `search_along_route`, never set `page_size` above 5,
+   never set `include_extended_details`, and never use
+   traffic-aware routing unless the user asks for it
+   knowing it bills at the Pro rate.
+
+## Steps
+
+1. Search with `search_places`, at most 5 places per
+   request. Resolve names or Maps URLs to Place IDs
+   with `resolve_names` or `resolve_maps_urls`.
+2. Show results with the Google Maps source links
+   right after the output, viewable in one interaction.
+   Attribution is required, not optional.
+3. Write the ledger with only these fields per place.
+   Place ID, the user's own note, priority, and the
+   date last checked. Nothing else from Google.
+4. Deduplicate by Place ID. The same place found by
+   two searches is one ledger line, never two.
+5. To review later, fetch details fresh, compare with
+   the user's note, and update the check date. Details
+   are re-fetched, never recalled from stored copies.
+
+## Output
+
+A ledger table of Place ID, user note, priority, and
+last checked date, ordered by priority, with Google
+Maps source links beside any search results shown.
+
+## Stop conditions
+
+- No key configured means stop and point to the README
+  setup. Never use anyone else's key.
+- Never store place names, addresses, phone numbers,
+  ratings, reviews, or other Google Maps content.
+  Coordinates may be kept at most 30 days; the safe
+  default is not to keep them at all.
+- Never send the data anywhere else, resell it, or
+  feed it to a model that caches, stores, or trains
+  on inputs.
+- Free range is 10,000 Essentials requests a month,
+  then $7 per 1,000. Pro is 5,000 free, then $14 per
+  1,000. Say so before any run that could bill.
+
+## Keep it running
+
+One honest place list, once. For a weekly ledger of
+the work nobody tracks, see Apitory: https://apitory.com

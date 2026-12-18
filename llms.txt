@@ -1,0 +1,38 @@
+# Apitory Agent Skills — Connected
+
+Small parts that make your AI a little smarter at one job.
+These ones connect to an official API with your own key.
+The key is yours, the billing account is yours, and
+nothing here stores your key or your data. If you're
+unsure, ask your AI to read one before installing and
+check that it's safe. Enjoy your AI life!
+
+Clean line (no connection, no key):
+https://github.com/Apitory/agent-skills
+
+## Promises (connected line)
+
+- Official APIs only. No scraping, no unofficial routes.
+- Your key stays yours. Environment variable or MCP
+  client settings only, never in files, ledgers, or chat.
+- The ledger follows the provider's terms. For Google
+  Maps, Place ID plus your note plus check date only.
+  Details are fetched fresh, with source links shown.
+- Billing is honest and yours. Free ranges, prices, and
+  higher-rate options are written down before any run,
+  with a budget alert as part of setup.
+
+## Skills
+
+- maps-place-ledger: Search Google Maps through the
+  official Maps Experience agent tools with the user's
+  own API key and keep a place ledger of Place IDs,
+  notes, and check dates. Use when building a list of
+  places to visit or contact, or when checking whether
+  saved places changed. Can search places and
+  deduplicate by Place ID; cannot work without the
+  user's key, and never stores or redistributes Google
+  Maps content.
+  Path: skills/maps-place-ledger/SKILL.md
+  Setup and pricing: README.md
+  More: https://apitory.com
