@@ -62,6 +62,21 @@ and expected result, and the items read and cost.
   Ask: "Before reading, estimate the cost of ledgering my last posts and stop at my budget."
   Flow: Cost is agreed first, the ledger stays inside it, and the next run compares cost with value.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Find which topics earn replies instead of silent impressions
+- Compare threads against single posts on the same topic
+- Check which posting times suit your own followers
+- Quote your own older posts and compare the second run
+- Try question posts and count real replies, not just likes
+- Weigh read cost against what each ledger actually taught you
+- Compare weeks you posted a series against weeks you did not
+- Refresh your pinned post when a newer post outperforms it
+- Compare link posts against text-only posts in your own account
+
 ## Stop conditions
 
 - No credits, no app, or no agreed budget means stop.

@@ -62,6 +62,21 @@ and one next video with its reason and expected result.
   Ask: "Show which of my topics went stale, with counts and check dates."
   Flow: Stale topics are marked, you revive or drop one, and the next ledger shows the result.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Compare title patterns between videos that grew and those that did not
+- Group thumbnails by style and see which style earns clicks
+- Test a series format against one-off videos in your own catalog
+- Check which upload days and times suit your own audience
+- Compare video lengths by topic instead of guessing one ideal length
+- Find old videos worth reviving with a follow-up or a playlist spot
+- Use comment counts to spot questions your viewers keep asking
+- Compare Shorts against long videos for the same topic
+- Audit descriptions for stale links and missing next-video pointers
+
 ## Stop conditions
 
 - No key configured means stop and point to setup.

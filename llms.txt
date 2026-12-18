@@ -144,3 +144,7 @@ https://github.com/Apitory/agent-skills
 - pinterest-account-ledger: Pain: Pins get saved but bring no visits you can trace. Ask: "Ledger my pins by board and show which boards perform and which went stale." Flow: Performing boards rise, you pin one more of that kind, then compare performance next time.
 - bluesky-account-ledger: Pain: Likes come in but conversations do not start. Ask: "Ledger my posts by group and show which kind earns replies, not just likes." Flow: Reply patterns become visible, you post one more of that kind, then compare replies next time.
 - threads-account-ledger: Pain: Posts get seen but replies stay rare. Ask: "Ledger my posts by group and show which kind earns replies and follows." Flow: Reply patterns become visible, you post one more of that kind, then compare next time.
+
+## Ideas
+
+Each skill file carries an Ideas section with nine one-line seeds for ways to use its ledger. They are starting points to ask your AI about, not procedures or promises.

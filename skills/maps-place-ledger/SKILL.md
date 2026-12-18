@@ -59,6 +59,21 @@ Maps source links beside any search results shown.
   Ask: "Re-check my saved competitor places and flag anything that changed since the last check date."
   Flow: Details are fetched fresh, changes are flagged, you adjust your plan, and the next check compares again.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Group your visit list by area so one trip covers nearby places
+- Re-check the oldest entries first and retire places that closed
+- Watch one neighborhood for newly appearing places over time
+- Keep follow-up dates in your own notes next to each Place ID
+- Compare how crowded two areas are for the same kind of place
+- Flag competitor places whose hours changed since your last check
+- Build a seasonal list: places worth revisiting only at certain times
+- Clean up duplicates so the same place never appears twice
+- Note your own access memos, like parking or entrance quirks, per place
+
 ## Stop conditions
 
 - No key configured means stop and point to the README

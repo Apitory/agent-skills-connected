@@ -63,6 +63,21 @@ with its reason and expected result.
   Ask: "List my boards with pin counts and last activity, and flag boards to revive or retire."
   Flow: Stale boards are named, you revive one, record the change, and compare next time.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Check which boards went stale and which still bring saves
+- Pin seasonal ideas ahead of the season using last year's pattern
+- Compare title wording between pins that get saved and those that do not
+- Separate pins people save from pins people actually click
+- Spot boards that overlap and could merge into one clearer board
+- Compare image shapes and styles across your own pins
+- Refresh old pins with new descriptions instead of starting over
+- Group product pins by board to see which shelf performs
+- Find topics you pin often that never turn into visits
+
 ## Stop conditions
 
 - No business account or no approved app means stop.

@@ -62,6 +62,21 @@ and one next post with its reason and expected result.
   Ask: "Show my posts by topic with counts and check dates, and mark stale topics."
   Flow: Topic balance becomes visible, you revive or drop one topic, and the next ledger compares.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Find which topics earn replies instead of silent views
+- Try question posts and count real replies, not just likes
+- Turn a well-replied topic into a small series and track it
+- Check which posting times suit your own followers
+- Compare media posts against text-only posts on the same topic
+- Spot topic scatter: many subjects, none of them building up
+- See which posts bring follows, not just views
+- Repost your own older posts and compare the second run
+- Plan seasonal posts from what worked in the same season before
+
 ## Stop conditions
 
 - No authorized app means stop. Never ask for the

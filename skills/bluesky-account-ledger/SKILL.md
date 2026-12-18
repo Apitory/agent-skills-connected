@@ -64,6 +64,21 @@ that impressions are not available.
   Ask: "Compare my posting rhythm with like, repost, and reply counts by week."
   Flow: Rhythm and counts sit side by side, you change one thing, and the next ledger compares. Note: no impression data exists here.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Find which posts start conversations instead of collecting likes
+- Compare thread length against replies on your own posts
+- Check which posting times suit your own followers
+- Quote your own older posts and compare the second run
+- Group posts by topic and see where your audience actually is
+- Try question posts and count replies, not just likes
+- Track a named series and compare it with one-off posts
+- Check whether posts with images earn more replies than text
+- Spot topics you post often that quietly go nowhere
+
 ## Stop conditions
 
 - Never post, delete, like, follow, or reply with

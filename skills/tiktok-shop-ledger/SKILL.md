@@ -61,6 +61,21 @@ its expected result. IDs and counts only.
   Ask: "List my waiting orders and low-stock products, oldest first, with the next action for each."
   Flow: Waiting time becomes visible, you clear the oldest first, and the next ledger shows whether waits shrank.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Queue slow products for a title or photo rethink, one at a time
+- Compare stock levels against sales pace to spot overstock early
+- Watch orders that sit unshipped longer than your usual pattern
+- Group return reasons from your own orders to find a fixable cause
+- Spot products that could be bundled together from your own catalog
+- Record each price change and compare sales before and after
+- Plan a seasonal calendar from your own past sales by month
+- List products with thin descriptions or missing details to fill in
+- Track which products bring repeat orders in aggregate
+
 ## Stop conditions
 
 - No authorized shop means stop. There is no official

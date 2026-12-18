@@ -63,6 +63,21 @@ and one next post with its reason and expected result.
   Ask: "Compare my best and worst posts and name what the best ones share."
   Flow: Common points and weakness named, pick one next post, record expectation, compare result.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Find which format people save: carousels, reels, or single photos
+- Compare first lines of captions between saved and ignored posts
+- Check which posting times suit your own followers
+- See which posts bring profile visits, not just likes
+- Group your hashtags and compare reach by group
+- Turn a well-saved post into a named series and track it
+- End captions with a question and compare comment counts
+- Plan seasonal content from what worked in the same season before
+- Spot topics you post often that quietly underperform
+
 ## Stop conditions
 
 - No professional account or no authorized app means

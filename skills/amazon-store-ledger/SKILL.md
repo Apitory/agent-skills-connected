@@ -61,6 +61,21 @@ its expected result. IDs and counts only.
   Ask: "Check my listings for missing information and weak points, ranked by how much they may cost sales."
   Flow: Problems are ranked, you fix the top one, record the change, and compare the product next time.
 
+## Ideas
+
+Seeds, not steps. Pick one and ask your AI to run it
+with this ledger.
+
+- Set reorder timing from your own stock and sales pace
+- Watch for rating drops on products that used to be stable
+- List listings with weak titles, images, or missing details
+- Group return reasons from your own orders to find a fixable cause
+- Compare your own seasonal sales to plan stock ahead of time
+- Track your own price changes and what happened to sales after
+- Flag suppressed or incomplete listings before they cost a season
+- Find aging inventory that may need a price or listing decision
+- Compare variations of the same product to see which one carries it
+
 ## Stop conditions
 
 - No Professional account, no approved developer
