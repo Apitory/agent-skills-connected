@@ -31,6 +31,8 @@ nothing and need no key, see the clean line:
 | Skill | Use when | Input | Output | Cannot |
 |---|---|---|---|---|
 | [maps-place-ledger](skills/maps-place-ledger/SKILL.md) | Building a list of places to visit or contact, or checking whether saved places changed | A search request and your own Google Maps API key | A ledger of Place ID, your note, priority, and last checked date | Work without your key; store or redistribute Google Maps content |
+| [tiktok-shop-ledger](skills/tiktok-shop-ledger/SKILL.md) | You sell on TikTok Shop and want stock, order, and next-action lists in one place | An authorized TikTok Shop and Partner Center app | A store ledger of low stock, waiting orders, and listing problems | Search the whole TikTok market, other sellers, or trending products |
+| [amazon-store-ledger](skills/amazon-store-ledger/SKILL.md) | You sell on Amazon or earn through Associates and want stock, order, and next-action lists | A Professional selling account with SP-API access, or a qualifying Associates account | A store ledger of low stock, waiting orders, and listing problems | Search the whole Amazon market or other sellers; work without the required account or sales record |
 
 ## Install
 
@@ -98,6 +100,32 @@ model that caches, stores, or trains on inputs.
 Not yet verified with a real key. The procedure follows
 Google's official documentation as of 2026-12-18, but
 no live run has been made from this repo yet.
+
+## Setup notes: tiktok-shop-ledger
+
+Official TikTok Shop Partner API only. You need a
+seller account, a Partner Center developer registration,
+and a shop that authorizes your app. App developers
+submit company information and a business certificate.
+US and UK partners also pass a compliance and legal
+review that can take three weeks or more. There is no
+official way to search the whole TikTok market, other
+sellers, or trending products, and this skill does not
+offer one. It reads the authorized shop's products and
+orders and ledgers IDs and counts, with no buyer
+personal details. Not yet verified with a real shop.
+
+## Setup notes: amazon-store-ledger
+
+Official Amazon APIs only. The own-store door is SP-API,
+which needs a Professional selling account and an
+approved developer profile. The Associates door is the
+Creators API, which replaced PA-API and needs Associates
+registration plus 10 qualifying sales in the past 30
+days. Without the required account or sales record,
+this skill cannot run, and it says so instead of
+offering a workaround. There is no official whole-market
+product search here. Not yet verified with a real store.
 
 ## License
 

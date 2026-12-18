@@ -36,3 +36,24 @@ https://github.com/Apitory/agent-skills
   Path: skills/maps-place-ledger/SKILL.md
   Setup and pricing: README.md
   More: https://apitory.com
+- tiktok-shop-ledger: Read your own TikTok Shop
+  products and orders through the official TikTok Shop
+  Partner API and keep a simple store ledger. Use when
+  you sell on TikTok Shop and want stock, order, and
+  next-action lists in one place. Can ledger the shop
+  that authorized the app; cannot search the whole
+  TikTok market, other sellers, or trending products.
+  Path: skills/tiktok-shop-ledger/SKILL.md
+  Setup notes: README.md
+  More: https://apitory.com
+- amazon-store-ledger: Read your own Amazon store
+  through the official Selling Partner API, or your
+  Associates link targets through the Creators API if
+  you qualify, and keep a simple store ledger. Use
+  when you sell on Amazon or earn through Associates
+  and want stock, order, and next-action lists. Can
+  ledger your own authorized account; cannot search
+  the whole Amazon market or other sellers.
+  Path: skills/amazon-store-ledger/SKILL.md
+  Setup notes: README.md
+  More: https://apitory.com
