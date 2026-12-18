@@ -53,6 +53,15 @@ An account ledger with counts by topic, what grew
 and why, the weakness, one next post with its reason
 and expected result, and the items read and cost.
 
+## Examples
+
+- Pain: Some posts get replies and most vanish, with no pattern you can see.
+  Ask: "Ledger my posts by topic and show which kind earns replies, counting the read cost first."
+  Flow: Reply patterns become visible, you post one more of that kind, then compare replies and cost.
+- Pain: Reading your own history costs money you did not plan.
+  Ask: "Before reading, estimate the cost of ledgering my last posts and stop at my budget."
+  Flow: Cost is agreed first, the ledger stays inside it, and the next run compares cost with value.
+
 ## Stop conditions
 
 - No credits, no app, or no agreed budget means stop.

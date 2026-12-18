@@ -29,10 +29,10 @@ https://github.com/Apitory/agent-skills
 
 - maps-place-ledger: Search Google Maps through the
   official Maps Experience agent tools with the user's
-  own API key and keep a place ledger of Place IDs,
+  own API key and keep a ledger of Place IDs,
   notes, and check dates. Use when building a list of
-  places to visit or contact, or when checking whether
-  saved places changed. Can search places and
+  places to visit or contact, or checking whether
+  saved places changed. Can search and
   deduplicate by Place ID; cannot work without the
   user's key, and never stores or redistributes Google
   Maps content.
@@ -127,3 +127,15 @@ https://github.com/Apitory/agent-skills
   Path: skills/threads-account-ledger/SKILL.md
   Setup notes: README.md
   More: https://apitory.com
+
+## Examples
+
+- maps-place-ledger: Pain: Your outreach list goes stale and you revisit closed places. Ask: "Build my visit list for cafes in this area, and note who I contacted and when each place was last checked." Flow: Ledger by Place ID, unchecked places rise to the top, visit the next ones, then compare who replied.
+- tiktok-shop-ledger: Pain: Some products never sell and you do not know which to fix first. Ask: "Ledger my shop products by sales and stock, and name the ones to fix or drop first." Flow: Ledger shows slow movers, you pick one fix, record what you expect, then compare sales next time.
+- amazon-store-ledger: Pain: Stock-outs and bad reviews reach you after the damage. Ask: "Ledger my products by stock and rating, and flag low stock and new low ratings first." Flow: Early flags rise to the top, you restock or fix one listing, then compare rating and stock next time.
+- youtube-channel-ledger: Pain: Videos do not grow and every upload feels like a guess. Ask: "Compare my best and worst videos and name the common points of what grew." Flow: Ledger by topic, common points and weakness named, pick one next video, compare with expectation.
+- instagram-account-ledger: Pain: You post often but do not know what people save. Ask: "Ledger my posts by group and show which kind gets saved and shared most." Flow: Saved-post patterns become visible, you make one more of that kind, then compare next time.
+- x-account-ledger: Pain: Some posts get replies and most vanish, with no pattern you can see. Ask: "Ledger my posts by topic and show which kind earns replies, counting the read cost first." Flow: Reply patterns become visible, you post one more of that kind, then compare replies and cost.
+- pinterest-account-ledger: Pain: Pins get saved but bring no visits you can trace. Ask: "Ledger my pins by board and show which boards perform and which went stale." Flow: Performing boards rise, you pin one more of that kind, then compare performance next time.
+- bluesky-account-ledger: Pain: Likes come in but conversations do not start. Ask: "Ledger my posts by group and show which kind earns replies, not just likes." Flow: Reply patterns become visible, you post one more of that kind, then compare replies next time.
+- threads-account-ledger: Pain: Posts get seen but replies stay rare. Ask: "Ledger my posts by group and show which kind earns replies and follows." Flow: Reply patterns become visible, you post one more of that kind, then compare next time.

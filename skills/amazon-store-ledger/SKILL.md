@@ -52,6 +52,15 @@ A store ledger with counts, the three lists, what
 sells and why, the weakness, and one next action with
 its expected result. IDs and counts only.
 
+## Examples
+
+- Pain: Stock-outs and bad reviews reach you after the damage.
+  Ask: "Ledger my products by stock and rating, and flag low stock and new low ratings first."
+  Flow: Early flags rise to the top, you restock or fix one listing, then compare rating and stock next time.
+- Pain: Listing problems hide among products that sell fine.
+  Ask: "Check my listings for missing information and weak points, ranked by how much they may cost sales."
+  Flow: Problems are ranked, you fix the top one, record the change, and compare the product next time.
+
 ## Stop conditions
 
 - No Professional account, no approved developer

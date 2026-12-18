@@ -54,6 +54,15 @@ An account ledger with counts by board or topic,
 what grew and why, the weakness, and one next pin
 with its reason and expected result.
 
+## Examples
+
+- Pain: Pins get saved but bring no visits you can trace.
+  Ask: "Ledger my pins by board and show which boards perform and which went stale."
+  Flow: Performing boards rise, you pin one more of that kind, then compare performance next time.
+- Pain: Boards pile up and you forget what each was for.
+  Ask: "List my boards with pin counts and last activity, and flag boards to revive or retire."
+  Flow: Stale boards are named, you revive one, record the change, and compare next time.
+
 ## Stop conditions
 
 - No business account or no approved app means stop.

@@ -45,6 +45,20 @@ nothing and need no key, see the clean line:
 | [bluesky-account-ledger](skills/bluesky-account-ledger/SKILL.md) | Tracking what you posted on Bluesky and how it performed | Nothing for public posts; an app password or OAuth if you authenticate | An account ledger of posts by group with like, repost, and reply counts | Read impressions or private analytics; Bluesky offers no analytics API |
 | [threads-account-ledger](skills/threads-account-ledger/SKILL.md) | Tracking what you posted on Threads and how it performed | A Meta app with the Threads use case, and your account as a Threads Tester | An account ledger of posts by group with metrics and check dates | Read other people's accounts or insights without Meta App Review |
 
+## Examples
+
+| Skill | Pain | Ask your AI |
+|---|---|---|
+| [maps-place-ledger](skills/maps-place-ledger/SKILL.md) | Your outreach list goes stale and you revisit closed places. | "Build my visit list for cafes in this area, and note who I contacted and when each place was last checked." |
+| [tiktok-shop-ledger](skills/tiktok-shop-ledger/SKILL.md) | Some products never sell and you do not know which to fix first. | "Ledger my shop products by sales and stock, and name the ones to fix or drop first." |
+| [amazon-store-ledger](skills/amazon-store-ledger/SKILL.md) | Stock-outs and bad reviews reach you after the damage. | "Ledger my products by stock and rating, and flag low stock and new low ratings first." |
+| [youtube-channel-ledger](skills/youtube-channel-ledger/SKILL.md) | Videos do not grow and every upload feels like a guess. | "Compare my best and worst videos and name the common points of what grew." |
+| [instagram-account-ledger](skills/instagram-account-ledger/SKILL.md) | You post often but do not know what people save. | "Ledger my posts by group and show which kind gets saved and shared most." |
+| [x-account-ledger](skills/x-account-ledger/SKILL.md) | Some posts get replies and most vanish, with no pattern you can see. | "Ledger my posts by topic and show which kind earns replies, counting the read cost first." |
+| [pinterest-account-ledger](skills/pinterest-account-ledger/SKILL.md) | Pins get saved but bring no visits you can trace. | "Ledger my pins by board and show which boards perform and which went stale." |
+| [bluesky-account-ledger](skills/bluesky-account-ledger/SKILL.md) | Likes come in but conversations do not start. | "Ledger my posts by group and show which kind earns replies, not just likes." |
+| [threads-account-ledger](skills/threads-account-ledger/SKILL.md) | Posts get seen but replies stay rare. | "Ledger my posts by group and show which kind earns replies and follows." |
+
 ## Install
 
 With the skills CLI:

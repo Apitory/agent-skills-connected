@@ -52,6 +52,15 @@ A store ledger with counts, the three lists, what
 sells and why, the weakness, and one next action with
 its expected result. IDs and counts only.
 
+## Examples
+
+- Pain: Some products never sell and you do not know which to fix first.
+  Ask: "Ledger my shop products by sales and stock, and name the ones to fix or drop first."
+  Flow: Ledger shows slow movers, you pick one fix, record what you expect, then compare sales next time.
+- Pain: Orders wait too long and stock-outs surprise you.
+  Ask: "List my waiting orders and low-stock products, oldest first, with the next action for each."
+  Flow: Waiting time becomes visible, you clear the oldest first, and the next ledger shows whether waits shrank.
+
 ## Stop conditions
 
 - No authorized shop means stop. There is no official

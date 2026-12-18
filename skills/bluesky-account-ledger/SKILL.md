@@ -5,9 +5,8 @@ description: Read your own Bluesky posts and counts through the official AT Prot
 
 # Bluesky Account Ledger
 
-This connects to Bluesky through the official
-AT Protocol. It reads one account's public posts
-and the counts anyone can see.
+This connects to Bluesky through the official AT Protocol. It reads one
+account's public posts and the counts anyone can see.
 
 ## Before the first read
 
@@ -39,8 +38,7 @@ and the counts anyone can see.
    Missing counts stay missing. Never invent one.
 3. Build the ledger by topic or format. Count posts
    per group and average the returned counts.
-4. Mark stale topics and posts still waiting on a
-   reply the user owes.
+4. Mark stale topics and posts waiting on a reply owed.
 5. Run the improvement loop. Compare your best and
    worst posts. Name the common points of what grew,
    and the weakness holding the rest back. Topic,
@@ -53,10 +51,18 @@ and the counts anyone can see.
 
 ## Output
 
-An account ledger with counts by group, what grew
-and why, the weakness, and one next post with its
-reason and expected result. The ledger states that
-impressions are not available.
+An account ledger with counts by group, what grew and why, the weakness,
+and one next post with its reason and expected result. The ledger states
+that impressions are not available.
+
+## Examples
+
+- Pain: Likes come in but conversations do not start.
+  Ask: "Ledger my posts by group and show which kind earns replies, not just likes."
+  Flow: Reply patterns become visible, you post one more of that kind, then compare replies next time.
+- Pain: You cannot tell if posting more often helps.
+  Ask: "Compare my posting rhythm with like, repost, and reply counts by week."
+  Flow: Rhythm and counts sit side by side, you change one thing, and the next ledger compares. Note: no impression data exists here.
 
 ## Stop conditions
 

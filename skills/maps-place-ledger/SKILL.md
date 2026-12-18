@@ -50,6 +50,15 @@ A ledger table of Place ID, user note, priority, and
 last checked date, ordered by priority, with Google
 Maps source links beside any search results shown.
 
+## Examples
+
+- Pain: Your outreach list goes stale and you revisit closed places.
+  Ask: "Build my visit list for cafes in this area, and note who I contacted and when each place was last checked."
+  Flow: Ledger by Place ID, unchecked places rise to the top, visit the next ones, then compare who replied.
+- Pain: A competitor changed hours or closed and you found out late.
+  Ask: "Re-check my saved competitor places and flag anything that changed since the last check date."
+  Flow: Details are fetched fresh, changes are flagged, you adjust your plan, and the next check compares again.
+
 ## Stop conditions
 
 - No key configured means stop and point to the README

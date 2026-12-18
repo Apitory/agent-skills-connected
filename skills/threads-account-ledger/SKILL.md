@@ -5,9 +5,8 @@ description: Read your own Threads posts and insights through the official Threa
 
 # Threads Account Ledger
 
-This connects to Threads through Meta's official
-Threads API. It reads one account. Yours, or one
-that authorized your app.
+This connects to Threads through Meta's official Threads API. It reads
+one account. Yours, or one that authorized your app.
 
 ## Before the first read
 
@@ -51,9 +50,17 @@ that authorized your app.
 
 ## Output
 
-An account ledger with counts by group, what grew
-and why, the weakness, and one next post with its
-reason and expected result.
+An account ledger with counts by group, what grew and why, the weakness,
+and one next post with its reason and expected result.
+
+## Examples
+
+- Pain: Posts get seen but replies stay rare.
+  Ask: "Ledger my posts by group and show which kind earns replies and follows."
+  Flow: Reply patterns become visible, you post one more of that kind, then compare next time.
+- Pain: Topics drift and your account loses its shape.
+  Ask: "Show my posts by topic with counts and check dates, and mark stale topics."
+  Flow: Topic balance becomes visible, you revive or drop one topic, and the next ledger compares.
 
 ## Stop conditions
 

@@ -5,9 +5,9 @@ description: Read a YouTube channel and search public videos through the officia
 
 # YouTube Channel Ledger
 
-This connects to YouTube through the official Data
-API v3. Public data reads with your API key. Your own
-channel's private data needs OAuth sign-in by you.
+This connects to YouTube through the official Data API v3. Public data
+reads with your API key. Your own channel's private data needs OAuth
+sign-in by you.
 
 ## Before the first read
 
@@ -50,9 +50,17 @@ channel's private data needs OAuth sign-in by you.
 
 ## Output
 
-A channel ledger with counts by topic, what grew and
-why, the weakness, and one next video with its reason
-and expected result.
+A channel ledger with counts by topic, what grew and why, the weakness,
+and one next video with its reason and expected result.
+
+## Examples
+
+- Pain: Videos do not grow and every upload feels like a guess.
+  Ask: "Compare my best and worst videos and name the common points of what grew."
+  Flow: Ledger by topic, common points and weakness named, pick one next video, compare with expectation.
+- Pain: Old topics quietly stop bringing viewers.
+  Ask: "Show which of my topics went stale, with counts and check dates."
+  Flow: Stale topics are marked, you revive or drop one, and the next ledger shows the result.
 
 ## Stop conditions
 
@@ -68,5 +76,5 @@ and expected result.
 
 ## Keep it running
 
-One honest channel list, once. For a weekly ledger of
-the work nobody tracks, see Apitory: https://apitory.com
+One honest channel list, once. For a weekly ledger of the work nobody
+tracks, see Apitory: https://apitory.com

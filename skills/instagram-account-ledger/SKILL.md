@@ -5,9 +5,9 @@ description: Read your own Instagram Business or Creator account posts and insig
 
 # Instagram Account Ledger
 
-This connects to Instagram through Meta's official
-Instagram API. It reads one professional account.
-Yours, or one you manage and added to your app.
+This connects to Instagram through Meta's official Instagram API. It
+reads one professional account. Yours, or one you manage and added to
+your app.
 
 ## Before the first read
 
@@ -51,9 +51,17 @@ Yours, or one you manage and added to your app.
 
 ## Output
 
-An account ledger with counts by group, what grew
-and why, the weakness, and one next post with its
-reason and expected result.
+An account ledger with counts by group, what grew and why, the weakness,
+and one next post with its reason and expected result.
+
+## Examples
+
+- Pain: You post often but do not know what people save.
+  Ask: "Ledger my posts by group and show which kind gets saved and shared most."
+  Flow: Saved-post patterns become visible, you make one more of that kind, then compare next time.
+- Pain: Good posts and weak posts look the same in your memory.
+  Ask: "Compare my best and worst posts and name what the best ones share."
+  Flow: Common points and weakness named, pick one next post, record expectation, compare result.
 
 ## Stop conditions
 
