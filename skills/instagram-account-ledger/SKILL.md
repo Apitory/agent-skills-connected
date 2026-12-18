@@ -1,6 +1,6 @@
 ---
 name: instagram-account-ledger
-description: Read your own Instagram Business or Creator account posts and insights through the official Instagram API and keep an account ledger. Use when tracking what you posted and how it performed. Can ledger the professional account that authorized the app; cannot read personal accounts, or other people's accounts without Meta App Review and Business Verification.
+description: Read your own Instagram Business or Creator account posts and insights through the official Instagram API and improve your own account with an account ledger. Use when tracking what you posted and how it performed. Can ledger the professional account that authorized the app; cannot read personal accounts, or other people's accounts without Meta App Review and Business Verification.
 ---
 
 # Instagram Account Ledger
@@ -38,17 +38,22 @@ Yours, or one you manage and added to your app.
    Never invent a number.
 3. Build the ledger by topic or format. Count posts
    per group and average the returned metrics.
-4. Mark stale groups with no new post in the period
-   the user cares about, and posts still waiting on
-   a reply the user owes.
-5. Re-read fresh next time and update the check date.
-   Compare counts, not copied follower details.
+4. Mark stale groups and posts still waiting on a
+   reply the user owes.
+5. Run the improvement loop. Compare your best and
+   worst posts. Name the common points of what grew,
+   and the weakness holding the rest back. Topic,
+   format, first line, posting rhythm.
+6. Pick one next post or fix only, with its reason
+   and the result you expect. Write both down. Next
+   time, re-read fresh and compare the result with
+   the expectation. Keep what worked.
 
 ## Output
 
-An account ledger with post counts by group, recent
-posts with metrics and check dates, and one next post
-to make, with its reason in one line.
+An account ledger with counts by group, what grew
+and why, the weakness, and one next post with its
+reason and expected result.
 
 ## Stop conditions
 
@@ -64,7 +69,4 @@ to make, with its reason in one line.
   and report it. Re-authorization is the account
   owner's step.
 
-## Keep it running
-
-One honest account list, once. For a weekly ledger of
-the work nobody tracks, see Apitory: https://apitory.com
+Weekly ledger help: https://apitory.com

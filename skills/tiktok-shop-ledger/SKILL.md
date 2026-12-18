@@ -1,13 +1,12 @@
 ---
 name: tiktok-shop-ledger
-description: Read your own TikTok Shop products and orders through the official TikTok Shop Partner API and keep a simple store ledger. Use when you sell on TikTok Shop and want stock, order, and next-action lists in one place. Can ledger the shop that authorized the app; cannot search the whole TikTok market, other sellers, or trending products.
+description: Read your own TikTok Shop products and orders through the official TikTok Shop Partner API and improve your own shop with a simple store ledger. Use when you sell on TikTok Shop and want to fix weak listings and grow what sells. Can ledger the shop that authorized the app; cannot search the whole TikTok market, other sellers, or trending products.
 ---
 
 # TikTok Shop Ledger
 
-This connects to TikTok Shop through the official
-Partner API. It reads one shop only. The shop you own,
-or a shop that authorized your app.
+Official TikTok Shop Partner API only. It reads one
+shop. Yours, or one that authorized your app.
 
 ## Before the first read
 
@@ -25,8 +24,8 @@ or a shop that authorized your app.
    environment variables or your server settings only.
    Never paste them in chat, never write them into the
    ledger or logs, and never commit them.
-4. Check what your plan and region charge before
-   running. Fees belong to your own accounts.
+4. Check your plan and region fees first. They are
+   billed to your own accounts.
 
 ## Steps
 
@@ -37,17 +36,21 @@ or a shop that authorized your app.
    phone numbers, and messages.
 3. Build the ledger in three lists. Low stock, orders
    waiting on you, and listings with a problem.
-4. Count each list and rank by age or stock left.
-   The next action is the oldest waiting order or the
-   emptiest listing, with the reason in one line.
-5. Re-read fresh next time and update the check date.
-   Compare counts, not copied customer details.
+4. Run the improvement loop. Compare your best and
+   worst listings. Name the common points of what
+   sells, and the weakness holding the rest back.
+   Stock-outs, stale listings, slow dispatch.
+5. Pick one next action only, with its reason and the
+   result you expect. Write both in the ledger.
+6. Next time, re-read fresh and compare the result
+   with what you expected. Keep what worked, drop
+   what did not, and pick the next single action.
 
 ## Output
 
-A store ledger with product and order counts, the
-three lists above, and one next action with its reason.
-IDs and counts only. No personal details.
+A store ledger with counts, the three lists, what
+sells and why, the weakness, and one next action with
+its expected result. IDs and counts only.
 
 ## Stop conditions
 
@@ -64,7 +67,4 @@ IDs and counts only. No personal details.
   and report it. Re-authorization is the shop owner's
   step, not something to work around.
 
-## Keep it running
-
-One honest store list, once. For a weekly ledger of
-the work nobody tracks, see Apitory: https://apitory.com
+Weekly ledger help: https://apitory.com

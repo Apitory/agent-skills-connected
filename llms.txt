@@ -18,6 +18,9 @@ https://github.com/Apitory/agent-skills
 - The ledger follows the provider's terms. For Google
   Maps, Place ID plus your note plus check date only.
   Details are fetched fresh, with source links shown.
+- Data is a means, improvement is the value. Ledger
+  your own numbers, name what grew and why, name the
+  weakness, pick one next action, compare next time.
 - Billing is honest and yours. Free ranges, prices, and
   higher-rate options are written down before any run,
   with a budget alert as part of setup.
@@ -38,9 +41,9 @@ https://github.com/Apitory/agent-skills
   More: https://apitory.com
 - tiktok-shop-ledger: Read your own TikTok Shop
   products and orders through the official TikTok Shop
-  Partner API and keep a simple store ledger. Use when
-  you sell on TikTok Shop and want stock, order, and
-  next-action lists in one place. Can ledger the shop
+  Partner API and improve your own shop with a simple
+  store ledger. Use when you sell on TikTok Shop and
+  want to fix weak listings and grow what sells. Can ledger the shop
   that authorized the app; cannot search the whole
   TikTok market, other sellers, or trending products.
   Path: skills/tiktok-shop-ledger/SKILL.md
@@ -49,9 +52,10 @@ https://github.com/Apitory/agent-skills
 - amazon-store-ledger: Read your own Amazon store
   through the official Selling Partner API, or your
   Associates link targets through the Creators API if
-  you qualify, and keep a simple store ledger. Use
-  when you sell on Amazon or earn through Associates
-  and want stock, order, and next-action lists. Can
+  you qualify, and improve your own store with a
+  simple store ledger. Use when you sell on Amazon
+  or earn through Associates and want to fix weak
+  listings and grow what sells. Can
   ledger your own authorized account; cannot search
   the whole Amazon market or other sellers.
   Path: skills/amazon-store-ledger/SKILL.md
@@ -59,19 +63,20 @@ https://github.com/Apitory/agent-skills
   More: https://apitory.com
 - youtube-channel-ledger: Read a YouTube channel and
   search public videos through the official YouTube
-  Data API v3 with the user's own API key, and keep a
-  channel ledger. Use when tracking your channel's
-  videos and counts, or checking what is public in a
-  topic. Can read public channel, video, and search
-  data; cannot upload, edit, or read private channel
+  Data API v3 with the user's own API key, and improve
+  your own channel with a channel ledger. Use when
+  tracking your videos and counts, or checking what
+  is public in a topic. Can read public channel,
+  video, and search data; cannot upload, edit, or
+  read private channel
   data with a key alone.
   Path: skills/youtube-channel-ledger/SKILL.md
   Setup notes: README.md
   More: https://apitory.com
 - instagram-account-ledger: Read your own Instagram
   Business or Creator account posts and insights
-  through the official Instagram API and keep an
-  account ledger. Use when tracking what you posted
+  through the official Instagram API and improve your
+  own account with an account ledger. Use when tracking what you posted
   and how it performed. Can ledger the professional
   account that authorized the app; cannot read
   personal accounts, or other people's accounts
@@ -81,8 +86,8 @@ https://github.com/Apitory/agent-skills
   More: https://apitory.com
 - x-account-ledger: Read your own X account posts and
   counts through the official X API on pay-per-use
-  credits and keep an account ledger. Use when
-  tracking what you posted and how it performed, with
+  credits and improve your own account with an account
+  ledger. Use when tracking what you posted and how it performed, with
   the cost counted first. Can ledger the account that
   owns the developer app at the owned-reads rate;
   cannot read for free, and cannot like, follow, or

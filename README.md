@@ -21,6 +21,11 @@ nothing and need no key, see the clean line:
   Maps that means Place ID, your note, and the check
   date only. Place details are fetched fresh each time,
   with Google Maps source links shown.
+- Data is a means, improvement is the value. Every
+  account skill runs the same loop. Ledger your own
+  numbers, name what grew and why, name the weakness,
+  pick one next action, then compare the result next
+  time.
 - Billing is honest and yours. Free ranges, prices, and
   the options that bill at a higher rate are written
   down before you run anything, with a budget alert as

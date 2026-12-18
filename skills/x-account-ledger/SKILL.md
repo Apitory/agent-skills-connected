@@ -1,13 +1,12 @@
 ---
 name: x-account-ledger
-description: Read your own X account posts and counts through the official X API on pay-per-use credits and keep an account ledger. Use when tracking what you posted and how it performed, with the cost counted first. Can ledger the account that owns the developer app at the owned-reads rate; cannot read for free, and cannot like, follow, or quote through the self-serve API.
+description: Read your own X account posts and counts through the official X API on pay-per-use credits and improve your own account with an account ledger. Use when tracking what you posted and how it performed, with the cost counted first. Can ledger the account that owns the developer app at the owned-reads rate; cannot read for free, and cannot like, follow, or quote through the self-serve API.
 ---
 
 # X Account Ledger
 
-This connects to X through the official X API. There
-is no free tier. You buy credits up front and every
-read draws them down, so count the cost before reading.
+Official X API only. No free tier. Credits are bought
+up front and reads draw them down. Count cost first.
 
 ## Before the first read
 
@@ -19,12 +18,10 @@ read draws them down, so count the cost before reading.
    settings only. Never paste them in chat, never
    write them into the ledger or logs, and never
    commit them.
-3. Know the prices before running, as of 2026-12-18.
-   Owned reads cost $0.001 per item. Reading other
-   posts costs $0.005 each, profiles $0.010 each.
-   Creating a post costs $0.015, or $0.200 with a URL.
-   Prices change, so check the official pricing page
-   and set spend warnings in the console first.
+3. Prices as of 2026-12-18. Owned reads $0.001 per
+   item, other posts $0.005, profiles $0.010, creating
+   a post $0.015 or $0.200 with a URL. Prices change,
+   so check the official page and set spend warnings.
 4. Agree a read budget with the user in items and
    dollars. Reading 1,000 of your own posts is about
    $1 at the owned rate. Reading strangers is not.
@@ -40,14 +37,21 @@ read draws them down, so count the cost before reading.
    and average the returned counts.
 4. Mark stale topics and posts still waiting on a
    reply the user owes.
-5. Report what the run cost in items read, next to
+5. Run the improvement loop. Compare your best and
+   worst posts. Name the common points of what grew,
+   and the weakness holding the rest back. Topic,
+   first line, length, posting rhythm.
+6. Pick one next post or fix only, with its reason
+   and the result you expect. Write both down. Next
+   time, compare the result with the expectation.
+7. Report what the run cost in items read, next to
    the ledger. No silent spend.
 
 ## Output
 
-An account ledger with post counts by topic, recent
-posts with counts and check dates, the items read and
-their cost, and one next post to make with its reason.
+An account ledger with counts by topic, what grew
+and why, the weakness, one next post with its reason
+and expected result, and the items read and cost.
 
 ## Stop conditions
 
@@ -64,7 +68,4 @@ their cost, and one next post to make with its reason.
 - When the budget is spent, stop. Do not top up or
   widen the read without the user saying so.
 
-## Keep it running
-
-One honest account list, once. For a weekly ledger of
-the work nobody tracks, see Apitory: https://apitory.com
+Weekly ledger help: https://apitory.com

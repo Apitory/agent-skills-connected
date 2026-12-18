@@ -1,6 +1,6 @@
 ---
 name: youtube-channel-ledger
-description: Read a YouTube channel and search public videos through the official YouTube Data API v3 with the user's own API key, and keep a channel ledger. Use when tracking your channel's videos and counts, or checking what is public in a topic. Can read public channel, video, and search data; cannot upload, edit, or read private channel data with a key alone.
+description: Read a YouTube channel and search public videos through the official YouTube Data API v3 with the user's own API key, and improve your own channel with a channel ledger. Use when tracking your videos and counts, or checking what is public in a topic. Can read public channel, video, and search data; cannot upload, edit, or read private channel data with a key alone.
 ---
 
 # YouTube Channel Ledger
@@ -37,16 +37,22 @@ channel's private data needs OAuth sign-in by you.
    it, and count the searches. The daily search bucket
    is the small one.
 4. Build the ledger by topic. Count videos per topic
-   and average counts. Mark stale topics with no new
-   video in the period the user cares about.
-5. Refresh stored public data within 30 days or drop
-   it. Counts in the ledger carry their check date.
+   and average counts. Mark stale topics.
+5. Run the improvement loop. Compare your best and
+   worst videos. Name the common points of what grew,
+   and the weakness holding the rest back. Topic,
+   title, length, opening, posting rhythm.
+6. Pick one next video or fix only, with its reason
+   and the result you expect. Write both down. Next
+   time, compare the result with the expectation.
+7. Refresh stored public data within 30 days or drop
+   it. Counts carry their check date.
 
 ## Output
 
-A channel ledger with video counts by topic, recent
-videos with counts and check dates, and one next topic
-or video to make, with its reason in one line.
+A channel ledger with counts by topic, what grew and
+why, the weakness, and one next video with its reason
+and expected result.
 
 ## Stop conditions
 
