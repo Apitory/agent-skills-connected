@@ -41,6 +41,9 @@ nothing and need no key, see the clean line:
 | [youtube-channel-ledger](skills/youtube-channel-ledger/SKILL.md) | Tracking your channel's videos and counts, or checking what is public in a topic | Your own YouTube Data API v3 key | A channel ledger of videos by topic with counts and check dates | Upload, edit, or read private channel data with a key alone |
 | [instagram-account-ledger](skills/instagram-account-ledger/SKILL.md) | Tracking what you posted on Instagram and how it performed | A Business or Creator account and a Meta app | An account ledger of posts by group with metrics and check dates | Read personal accounts, or other people's accounts without App Review and Business Verification |
 | [x-account-ledger](skills/x-account-ledger/SKILL.md) | Tracking what you posted on X and how it performed, with the cost counted first | An X developer app owned by your account, plus pay-per-use credits | An account ledger of posts by topic, with items read and their cost | Read for free; like, follow, or quote through the self-serve API |
+| [pinterest-account-ledger](skills/pinterest-account-ledger/SKILL.md) | Tracking what you pinned and how it performed | A Pinterest business account and an approved developer app | An account ledger of pins by board or topic with metrics and check dates | Read other people's accounts, or skip Pinterest app review |
+| [bluesky-account-ledger](skills/bluesky-account-ledger/SKILL.md) | Tracking what you posted on Bluesky and how it performed | Nothing for public posts; an app password or OAuth if you authenticate | An account ledger of posts by group with like, repost, and reply counts | Read impressions or private analytics; Bluesky offers no analytics API |
+| [threads-account-ledger](skills/threads-account-ledger/SKILL.md) | Tracking what you posted on Threads and how it performed | A Meta app with the Threads use case, and your account as a Threads Tester | An account ledger of posts by group with metrics and check dates | Read other people's accounts or insights without Meta App Review |
 
 ## Install
 
@@ -155,6 +158,32 @@ $0.001 per item, other post reads $0.005, profile reads
 $0.010, and creating a post $0.015 or $0.200 with a URL.
 Check current prices in the Developer Console and set
 spend warnings before reading.
+
+None of these three has been verified with a real
+account from this repo yet. Procedures follow the
+official documentation as of 2026-12-18.
+
+## Setup notes: pinterest, bluesky, threads
+
+The Pinterest API v5 is free and serves business
+accounts. Trial access allows about 1,000 requests
+a day for development. Standard access needs app
+review with a video demo. It reads your own pins,
+boards, and analytics only.
+
+Bluesky runs on the official AT Protocol. Public
+posts can be read with no key, no review, and no
+fee. Authenticated access uses an app password or
+OAuth, never your main password. There is no
+analytics API, so impressions and profile views do
+not exist as numbers to read. Likes, reposts,
+quotes, and replies are all the ledger gets.
+
+The Threads API needs a Meta app with the Threads
+use case. Your own account works through a Threads
+Tester invitation with no App Review. Other
+people's accounts and insights need Meta App
+Review. Meta charges nothing per call.
 
 None of these three has been verified with a real
 account from this repo yet. Procedures follow the
