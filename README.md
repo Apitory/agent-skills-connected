@@ -7,8 +7,9 @@ is yours, and nothing here stores your key or your data.
 If you're unsure, ask your AI to read one before
 installing and check that it's safe. Enjoy your AI life!
 
-Tools for improvement. No guarantees — your AI does
-the work; these parts teach it how to go about it.
+Tools for improving your account together with your
+AI. Your AI does the work; these parts teach it how
+to go about it.
 
 This is the connected line. For skills that connect to
 nothing and need no key, see the clean line:
