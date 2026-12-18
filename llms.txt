@@ -25,6 +25,7 @@ https://github.com/Apitory/agent-skills
 - Data is a means, improvement is the value. Ledger
   your own numbers, name what grew and why, name the
   weakness, pick one next action, compare next time.
+- One pain per skill, kept as short as the job allows.
 - Billing is honest and yours. Free ranges, prices, and
   higher-rate options are written down before any run,
   with a budget alert as part of setup.

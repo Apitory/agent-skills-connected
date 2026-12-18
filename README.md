@@ -30,6 +30,7 @@ nothing and need no key, see the clean line:
   numbers, name what grew and why, name the weakness,
   pick one next action, then compare the result next
   time.
+- One pain per skill, kept as short as the job allows.
 - Billing is honest and yours. Free ranges, prices, and
   the options that bill at a higher rate are written
   down before you run anything, with a budget alert as
