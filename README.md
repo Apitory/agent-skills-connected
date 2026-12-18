@@ -33,6 +33,9 @@ nothing and need no key, see the clean line:
 | [maps-place-ledger](skills/maps-place-ledger/SKILL.md) | Building a list of places to visit or contact, or checking whether saved places changed | A search request and your own Google Maps API key | A ledger of Place ID, your note, priority, and last checked date | Work without your key; store or redistribute Google Maps content |
 | [tiktok-shop-ledger](skills/tiktok-shop-ledger/SKILL.md) | You sell on TikTok Shop and want stock, order, and next-action lists in one place | An authorized TikTok Shop and Partner Center app | A store ledger of low stock, waiting orders, and listing problems | Search the whole TikTok market, other sellers, or trending products |
 | [amazon-store-ledger](skills/amazon-store-ledger/SKILL.md) | You sell on Amazon or earn through Associates and want stock, order, and next-action lists | A Professional selling account with SP-API access, or a qualifying Associates account | A store ledger of low stock, waiting orders, and listing problems | Search the whole Amazon market or other sellers; work without the required account or sales record |
+| [youtube-channel-ledger](skills/youtube-channel-ledger/SKILL.md) | Tracking your channel's videos and counts, or checking what is public in a topic | Your own YouTube Data API v3 key | A channel ledger of videos by topic with counts and check dates | Upload, edit, or read private channel data with a key alone |
+| [instagram-account-ledger](skills/instagram-account-ledger/SKILL.md) | Tracking what you posted on Instagram and how it performed | A Business or Creator account and a Meta app | An account ledger of posts by group with metrics and check dates | Read personal accounts, or other people's accounts without App Review and Business Verification |
+| [x-account-ledger](skills/x-account-ledger/SKILL.md) | Tracking what you posted on X and how it performed, with the cost counted first | An X developer app owned by your account, plus pay-per-use credits | An account ledger of posts by topic, with items read and their cost | Read for free; like, follow, or quote through the self-serve API |
 
 ## Install
 
@@ -126,6 +129,31 @@ days. Without the required account or sales record,
 this skill cannot run, and it says so instead of
 offering a workaround. There is no official whole-market
 product search here. Not yet verified with a real store.
+
+## Setup notes: youtube, instagram, x
+
+YouTube Data API v3 is free and quota-limited. Default
+daily allowances as of 2026-12-18 are 100 search calls,
+100 uploads, and 10,000 units for everything else, with
+most reads costing 1 unit. A key reads public data.
+Private channel data and writes need OAuth.
+
+The Instagram API serves Business and Creator accounts
+only. Standard Access covers accounts you own or manage
+with no App Review. Serving other people's accounts
+needs Advanced Access, meaning App Review and Business
+Verification. Meta charges nothing per call.
+
+The X API has no free tier. It is pay-per-use credits.
+As of 2026-12-18, owned reads of your own account cost
+$0.001 per item, other post reads $0.005, profile reads
+$0.010, and creating a post $0.015 or $0.200 with a URL.
+Check current prices in the Developer Console and set
+spend warnings before reading.
+
+None of these three has been verified with a real
+account from this repo yet. Procedures follow the
+official documentation as of 2026-12-18.
 
 ## License
 

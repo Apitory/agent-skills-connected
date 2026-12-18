@@ -57,3 +57,36 @@ https://github.com/Apitory/agent-skills
   Path: skills/amazon-store-ledger/SKILL.md
   Setup notes: README.md
   More: https://apitory.com
+- youtube-channel-ledger: Read a YouTube channel and
+  search public videos through the official YouTube
+  Data API v3 with the user's own API key, and keep a
+  channel ledger. Use when tracking your channel's
+  videos and counts, or checking what is public in a
+  topic. Can read public channel, video, and search
+  data; cannot upload, edit, or read private channel
+  data with a key alone.
+  Path: skills/youtube-channel-ledger/SKILL.md
+  Setup notes: README.md
+  More: https://apitory.com
+- instagram-account-ledger: Read your own Instagram
+  Business or Creator account posts and insights
+  through the official Instagram API and keep an
+  account ledger. Use when tracking what you posted
+  and how it performed. Can ledger the professional
+  account that authorized the app; cannot read
+  personal accounts, or other people's accounts
+  without Meta App Review and Business Verification.
+  Path: skills/instagram-account-ledger/SKILL.md
+  Setup notes: README.md
+  More: https://apitory.com
+- x-account-ledger: Read your own X account posts and
+  counts through the official X API on pay-per-use
+  credits and keep an account ledger. Use when
+  tracking what you posted and how it performed, with
+  the cost counted first. Can ledger the account that
+  owns the developer app at the owned-reads rate;
+  cannot read for free, and cannot like, follow, or
+  quote through the self-serve API.
+  Path: skills/x-account-ledger/SKILL.md
+  Setup notes: README.md
+  More: https://apitory.com
