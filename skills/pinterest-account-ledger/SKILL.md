@@ -65,8 +65,8 @@ with its reason and expected result.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Check which boards went stale and which still bring saves
 - Pin seasonal ideas ahead of the season using last year's pattern

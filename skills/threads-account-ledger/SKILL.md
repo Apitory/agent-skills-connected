@@ -64,8 +64,8 @@ and one next post with its reason and expected result.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Find which topics earn replies instead of silent views
 - Try question posts and count real replies, not just likes

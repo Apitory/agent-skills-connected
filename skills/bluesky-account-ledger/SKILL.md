@@ -66,8 +66,8 @@ that impressions are not available.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Find which posts start conversations instead of collecting likes
 - Compare thread length against replies on your own posts

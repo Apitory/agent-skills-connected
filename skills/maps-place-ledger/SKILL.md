@@ -61,8 +61,8 @@ Maps source links beside any search results shown.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Group your visit list by area so one trip covers nearby places
 - Re-check the oldest entries first and retire places that closed

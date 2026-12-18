@@ -64,8 +64,8 @@ and one next video with its reason and expected result.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Compare title patterns between videos that grew and those that did not
 - Group thumbnails by style and see which style earns clicks

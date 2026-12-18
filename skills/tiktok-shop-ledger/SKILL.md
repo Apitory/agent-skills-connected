@@ -63,8 +63,8 @@ its expected result. IDs and counts only.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Queue slow products for a title or photo rethink, one at a time
 - Compare stock levels against sales pace to spot overstock early

@@ -65,8 +65,8 @@ and one next post with its reason and expected result.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Find which format people save: carousels, reels, or single photos
 - Compare first lines of captions between saved and ignored posts

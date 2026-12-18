@@ -64,8 +64,8 @@ and expected result, and the items read and cost.
 
 ## Ideas
 
-Seeds, not steps. Pick one and ask your AI to run it
-with this ledger.
+Seeds, not steps. Ask your AI to run any of these
+with this ledger — as many as you like.
 
 - Find which topics earn replies instead of silent impressions
 - Compare threads against single posts on the same topic

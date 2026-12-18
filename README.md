@@ -64,7 +64,7 @@ nothing and need no key, see the clean line:
 | [bluesky-account-ledger](skills/bluesky-account-ledger/SKILL.md) | Likes come in but conversations do not start. | "Ledger my posts by group and show which kind earns replies, not just likes." |
 | [threads-account-ledger](skills/threads-account-ledger/SKILL.md) | Posts get seen but replies stay rare. | "Ledger my posts by group and show which kind earns replies and follows." |
 
-Each skill also carries an Ideas section: nine seeds for ways to use the ledger. Pick one and ask your AI to run it.
+Each skill also carries an Ideas section: nine seeds for ways to use the ledger. Ask your AI to run any of them — as many as you like.
 
 ## Install
 
